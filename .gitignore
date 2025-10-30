@@ -1,0 +1,9 @@
+target/
+out/
+.mvn/
+.idea/
+.vscode/
+/src
+.DS_Store
+.flattened-pom.xml
+*.code-workspace
